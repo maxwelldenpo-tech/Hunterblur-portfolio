@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hunter Blur Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ad3923a088.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section class="header" id="home">
+        <div class="container">
+        <nav>
+            <a href="#"><img src="images/logo.png"></a>
+           <div class="nav-links">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        </div>
+        <div class="text-box">
+            <p><span>Web Designer</span></p>
+            <h1>Hello, I'm <span>Maxwell</span><br> Atira From Kenya</h1>
+        </div>
+         </div>
+    </section>
+    <section class="about" id="about">
+            <div class="container">
+              <div class="row">
+                <div class="about-col-1">
+                    <img src="images/background.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I am a passionate Web Designer and Front-End Developer focused on creating modern, responsive, and user-friendly websites. I enjoy turning ideas into visually appealing digital experiences that work seamlessly across all devices. With a strong eye for design and attention to detail, I aim to build websites that are not only beautiful but also functional and easy to navigate. I am continuously improving my skills in HTML, CSS, and JavaScript to deliver better and more professional web solutions for clients.</p><br>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab(event,'skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab(event,'experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab(event,'education')">Education</p>
+                   
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>E-commerce</span><br>Designing Web/App Interfaces</li>
+                            <li><span>Web Development</span><br>Web App Development</li>
+                            <li><span>App Development</span><br>Building Android/ios Apps</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2024-current</span><br>Designing Web/App Interfaces at Safaricom</li>
+                            <li><span>2022-2024</span><br>Team leader at Kenya Power</li>
+                            <li><span>2020-2022</span><br>Internship at CBK</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2019</span><br>Kenyatta University</li>
+                            <li><span>2018</span><br>Youtube University</li>
+                            <li><span>2017</span><br>Tech observation from peers</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>I create modern, responsive, and user-friendly websites that provide an excellent user experience across desktop, tablet, and mobile devices.</p>
+                    <a href="#">learn more</a>
+                </div>
+                <div>
+                   <i class="fa-brands fa-app-store-ios"></i>
+                    <h2>App Design</h2>
+                    <p>I design intuitive and visually appealing mobile application interfaces that focus on usability, accessibility, and seamless user interaction.</p>
+                    <a href="#">learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Portfolio Design</h2>
+                    <p>I build professional portfolio websites that showcase your skills, projects, and achievements to help you attract clients and employers.</p>
+                    <a href="#">learn more</a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png">
+                    <div class="layer">
+                        <h3>Business Website</h3>
+                        <p>A modern business website for showcasing products and services.</p>
+                        <a href="#">View Project</a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png">
+                    <div class="layer">
+                        <h3>E-commerce Website</h3>
+                        <p>A responsive e-commerce platform for buying and selling products online.</p>
+                        <a href="#">View Project</a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png">
+                    <div class="layer">
+                        <h3>Portfolio Website</h3>
+                        <p>A modern portfolio website for showcasing creative work and achievements.</p>
+                        <a href="#">View Project</a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-envelope"></i>maxwelldenpo@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+254726809726</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Send Message</button>
+                </form>
+                </div>
+            
+            </div>
+
+        </div>
+        <div class="copy-right">
+            <p>Copyright &copy; 2026 Hunter Blur.<i class="fa-solid fa-copyright"></i> All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(event, tabname) {
+    for (let tablink of tablinks) {
+        tablink.classList.remove("active-link");
+    }
+
+    for (let tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+    }
+
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+    </script>
+
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    
+        
+    
+</body>
+</html>
